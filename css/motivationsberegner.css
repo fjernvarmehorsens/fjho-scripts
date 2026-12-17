@@ -1,0 +1,36 @@
+@charset "utf-8";
+/* CSS Document */
+#prisberegner .results {
+  display: none;
+}
+
+#prisberegner .results--expanded {
+  display: block;
+}
+
+#prisberegner {
+  overflow: hidden;
+  transition: height 0.4s ease;
+}
+
+#prisberegner .results {
+  display: block;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: opacity 0.3s ease;
+}
+
+#prisberegner .results--expanded {
+  display: block;
+  opacity: 1;
+  max-height: none;
+}
+.resultatergod {background-color: green;
+  color: white;
+  }	
+.resultaterbad {background-color: #FF0000;
+  color: white;
+ }
+.resultaterneutral {background-color: gray; color: white;
+}
