@@ -1,0 +1,32 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* Tvinger MathJax v3 elementer til at blive vist, uanset hvad config.css siger */
+mjx-container, 
+mjx-container[display="true"], 
+.MathJax, 
+.MathJax_Display {
+  display: inline-block !important;
+}
+
+mjx-container[display="block"] {
+  display: block !important;
+}
+
+/* Tvinger BÅDE containeren OG det indre grafik-lag frem, selvom browseren ikke har defineret dem endnu */
+mjx-container:not(:defined),
+mjx-chtml:not(:defined),
+.mjx-chtml:not(:defined) {
+  display: inline-block !important;
+  visibility: visible !important;
+}
+
+mjx-container[display="block"]:not(:defined) {
+  display: block !important;
+}
+
+/* Sørg for at det usynlige MathML-lag forbliver skjult, så det ikke forstyrrer layoutet */
+mjx-container .MJX-TEX,
+mjx-container mjx-math {
+  display: none !important;
+}
