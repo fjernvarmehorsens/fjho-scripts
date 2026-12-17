@@ -1,0 +1,107 @@
+@charset "utf-8";
+/* CSS Document */
+/* 
+Max width before this PARTICULAR table gets nasty
+This query will take effect for any screen smaller than 760px
+and also iPads specifically.
+*/
+/* 
+Generic Styling, for Desktops/Laptops 
+*/
+
+#vvstable table { 
+  width: 100%; 
+  border-collapse: collapse; 
+}
+/* Zebra striping */
+#vvstable tr:nth-of-type(odd) { 
+  background: #fff; 
+}
+#vvstable th { 
+  background: #333; 
+  color: white; 
+  font-weight: bold; 
+}
+#vvstable td, #vvstable  th { 
+  padding: 2px; 
+  border: 1px solid #ccc; 
+  text-align: left; 
+	font-size: 0.8rem;
+}
+@media 
+only screen and (max-width: 747px),
+(min-device-width: 768px) and (max-device-width: 1024px)  {
+	/* Force table to not be like tables anymore */
+#vvstable table, #vvstable th, #vvstable tbody, #vvstable td, #vvstable tr { 
+		display: block; 
+	}
+	
+	/* Hide table headers (but not display: none;, for accessibility) */
+#vvstable tr th { 
+		position: absolute;
+		top: -9999px;
+		left: -9999px;
+	}
+	
+#vvstable tr { border: 1px solid #ccc; }
+	
+#vvstable td { 
+		/* Behave  like a "row" */
+		border: none;
+		border-bottom: 1px solid #eee; 
+		position: relative;
+		padding-left: 50%; 
+	}
+	
+#vvstable td:before { 
+		/* Now like a table header */
+		position: absolute;
+		/* Top/left values mimic padding */
+		top: 6px;
+		left: 6px;
+		width: 45%; 
+		padding-right: 10px; 
+		white-space: nowrap;
+	}
+	
+	/*
+	Label the data
+	*/
+#vvstable td:nth-of-type(1):before { content: "Navn"; }
+#vvstable td:nth-of-type(2):before { content: "Adresse"; }
+#vvstable td:nth-of-type(3):before { content: "Postnr/By"; }
+#vvstable td:nth-of-type(4):before { content: "Tlf"; }
+#vvstable td:nth-of-type(5):before { content: "Kontaktperson"; }
+#vvstable td:nth-of-type(6):before { content: "Hjemmeside"; }
+#vvstable td:nth-of-type(7):before { content: "E-mail"; }
+	}
+
+
+/*OMSTILLINGSPLANER*/
+
+
+
+#omstillingsplaner table, #omstillingsplaner2 table { 
+  width: 100%; 
+  border-collapse: collapse; 
+}
+/* Zebra striping */
+#omstillingsplaner tr:nth-of-type(odd), #omstillingsplaner2 tr:nth-of-type(odd) { 
+  background: #fff; 
+}
+#omstillingsplaner th { 
+  background: #00497E; 
+  color: white; 
+  font-weight: bold; 
+}
+#omstillingsplaner2 th { 
+  background: #006554; 
+  color: white; 
+  font-weight: bold; 
+}
+#omstillingsplaner td, #omstillingsplaner  th, #omstillingsplaner2 td, #omstillingsplaner2 th { 
+  padding: 2px; 
+  border: 1px solid #ccc; 
+  text-align: left; 
+	font-size: 0.8rem;
+}
