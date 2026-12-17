@@ -1,0 +1,78 @@
+@charset "utf-8";
+/* CSS Document */
+/* container */
+.share-container{
+  position: relative;
+  display: inline-block;
+}
+
+/* skjul checkbox */
+.share-container .share-toggle{
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* “knap” */
+.share-button{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+
+  padding: 8px 12px;
+  border-radius: 999px;
+
+  color: var(--buttonMoliriTextColor, #ffffff);
+  background: var(--primaryColorWeb, #0b5cff);
+  border: 1px solid rgba(0,0,0,.08);
+}
+
+.share-button:hover{
+  filter: brightness(0.95);
+}
+
+.share-button:focus{
+  outline: 2px solid var(--primaryColorWeb, #0b5cff);
+  outline-offset: 2px;
+}
+
+/* popup */
+.share-popup{
+  position: absolute;
+  left: 0;
+  top: 100%;
+  margin-top: 10px;
+  z-index: 9999;
+
+  background: var(--mainBgColor, #ffffff);
+  border: 1px solid rgba(0,0,0,.15);
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.18);
+
+  padding: 10px 12px;
+  white-space: nowrap;
+  display: none;
+}
+
+/* vis popup når checkbox er checked */
+.share-container .share-toggle:checked ~ .share-popup{
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* links/ikoner i popup */
+.share-popup a{
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 6px;
+  color: var(--primaryColorWeb, #0b5cff); /* påvirker nogle ikon-sæt */
+}
+
+.share-popup a:hover{
+  background: rgba(0,0,0,.06);
+}
